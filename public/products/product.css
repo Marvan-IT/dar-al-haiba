@@ -1,0 +1,49 @@
+/* Dar Al Haiba — single-product pages (virtual try-on trial).
+   Colours and type match css/styles.css; this file only adds the product layout. */
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #FBF8F2; color: #17150F; font-family: "Jost", system-ui, sans-serif;
+       -webkit-font-smoothing: antialiased; }
+a { color: #8F6C1E; text-decoration: none; }
+a:hover { color: #17150F; }
+img { display: block; }
+
+.pp-header { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+             padding: 16px clamp(20px, 5vw, 40px); border-bottom: 1px solid rgba(23,21,15,0.09); }
+.pp-brand { font-family: "Marcellus", serif; font-size: 15px; letter-spacing: 0.32em;
+            text-transform: uppercase; color: #17150F; }
+.pp-test { padding: 6px 12px; border-radius: 999px; border: 1px dashed rgba(143,108,30,0.6);
+           font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: #8F6C1E; }
+
+.pp-main { max-width: 1100px; margin: 0 auto; padding: clamp(24px, 5vw, 64px) clamp(20px, 5vw, 40px);
+           display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+           gap: clamp(24px, 5vw, 64px); align-items: start; }
+@media (max-width: 760px) { .pp-main { grid-template-columns: 1fr; } }
+
+.pp-photo { position: relative; aspect-ratio: 2 / 3; background: #F2ECE0; overflow: hidden;
+            border-radius: 4px; }
+.pp-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+.pp-eyebrow { margin: 0 0 10px; font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase;
+              color: #8F6C1E; }
+.pp-title { margin: 0 0 6px; font-family: "Marcellus", serif; font-weight: 400;
+            font-size: clamp(32px, 4.4vw, 48px); line-height: 1.08; }
+.pp-title-ar { margin: 0 0 20px; font-family: "Noto Kufi Arabic", sans-serif; font-weight: 600;
+               font-size: 20px; color: #544E42; }
+.pp-desc { margin: 0 0 28px; font-size: 16px; line-height: 1.7; font-weight: 300; color: #544E42; }
+
+.pp-box { margin: 0 0 16px; padding: 18px 20px; border-radius: 4px; background: #FFFFFF;
+          border: 1px solid rgba(23,21,15,0.09); font-size: 14px; line-height: 1.65;
+          font-weight: 300; color: #544E42; }
+.pp-box h2 { margin: 0 0 8px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+             font-weight: 500; color: #17150F; }
+.pp-box p { margin: 0; }
+.pp-box p + p { margin-top: 8px; }
+.pp-ar { font-family: "Noto Kufi Arabic", sans-serif; line-height: 1.9; }
+
+.pp-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.pp-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 14px 26px;
+          border-radius: 999px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; }
+.pp-btn-dark { background: #17150F; color: #FBF8F2; }
+.pp-btn-dark:hover { background: #8F6C1E; color: #FBF8F2; }
+.pp-btn-line { border: 1px solid rgba(23,21,15,0.2); color: #17150F; }
