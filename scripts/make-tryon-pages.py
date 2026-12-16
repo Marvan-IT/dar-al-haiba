@@ -20,7 +20,6 @@ OUT = ROOT / "public" / "products"
 SITE = "https://daralhaibatrading.com"
 PHONE = "971508299582"
 ANYWEAR = "https://anywear.decart.ai/widget/latest/anywear.js?domain=daralhaibatrading.com"
-DECART_PRIVACY = "https://docs.platform.decart.ai/resources/privacy-policy"
 
 # How to stand for each garment. Phone selfies show head to chest, so
 # full-length garments need the phone propped up.
@@ -126,17 +125,6 @@ def page(slug, name, name_ar, image, alt, desc, framing):
       <p class="pp-ar" lang="ar" dir="rtl">اضغط على زر التجربة واسمح باستخدام الكاميرا. {e(tip_ar)}</p>
     </section>
 
-    <section class="pp-box">
-      <h2>Your camera and privacy</h2>
-      <p>Try-on is provided by Decart (Anywear). Your camera video is sent to their servers to
-        draw the garment on you; Dar Al Haiba does not see or keep it.
-        <a href="{DECART_PRIVACY}" target="_blank" rel="noopener">Decart's privacy policy</a>.</p>
-      <p>This is a style preview made by AI. Colours and trim may differ from the real garment,
-        and it does not show fit. Every piece is tailored to you in store.</p>
-      <p class="pp-ar" lang="ar" dir="rtl">تقدّم خدمة التجربة شركة Decart (Anywear)، ويُرسل فيديو الكاميرا إلى خوادمها
-        لعرض القطعة عليك، ولا تطّلع عليه دار الهيبة ولا تحتفظ به. هذه معاينة للشكل بالذكاء الاصطناعي،
-        وقد تختلف الألوان والحواشي عن القطعة الحقيقية، ولا تُظهر المقاس.</p>
-    </section>
 
     <div class="pp-actions">
       <a class="pp-btn pp-btn-dark" href="{fitting}" target="_blank" rel="noopener">Book a fitting</a>
